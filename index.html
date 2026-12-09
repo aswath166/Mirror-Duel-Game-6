@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Mirror Duel</title>
+<meta name="claude:search" content="Mirror Duel is a 2D boxing-style action game with two levels. You fight a CPU opponent that copies your previous attack and stance, so you read its telegraph and counter it. Flat teal-versus-orange look, ring with ropes, health and stamina bars, score, timer, keyboard and touch controls.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="style.css"></head><body><div id="app">
+<h1>Mirror Duel</h1>
+<div class="pn">
+ <div id="hud">
+  <div class="l"><div class="nm"><span>P1 · Tempo</span></div><div class="bar"><i id="h1" style="background:var(--c1)"></i><b id="n1">100</b></div><div class="st"><i id="s1"></i></div></div>
+  <div id="mid"><div id="rd">ROUND 1</div><div id="tm">60</div><div>YOU P1 · CPU</div></div>
+  <div class="r"><div class="nm"><span></span><span>Reach · P2</span></div><div class="bar"><i id="h2" style="background:var(--c2)"></i><b id="n2">100</b></div><div class="st"><i id="s2"></i></div></div>
+ </div>
+ <canvas id="cv" width="960" height="540"></canvas>
+ <div id="bot"><div id="sc">Score <b id="scv">0</b> · Combo <b id="cb">x0</b></div><div><button class="g" id="bp">Pause</button> <button class="g" id="br">Restart</button></div>
+ <div id="hint">Light checks movement. Crouch + Light beats standing guard. Heavy beats crouch guard.</div></div>
+ <div id="ov"></div>
+</div>
+<div id="keys">Move A/D or ←/→ · Crouch S/↓ · Light J/Z · Heavy K/X · Guard L/C/Shift · Dash Space · Pause P · Restart R</div>
+<div id="tc"><button data-k="L">◀</button><button data-k="R">▶</button><button data-k="D">Crouch</button><button data-k="G">Guard</button><button data-k="dash">Dash</button><button data-k="lt">Light</button><button data-k="hv">Heavy</button><button data-k="P">Pause</button></div>
+</div>
+<script src="game.js"></script></body></html>
